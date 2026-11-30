@@ -518,6 +518,11 @@ body.sidebar-open .menu-toggle span:nth-child(3) {
   color: var(--muted);
 }
 
+.site-footer .proto-note {
+  margin: 6px 0 0;
+  font-weight: 600;
+}
+
 /* ---------- 4. Page hero (same structure on every page) ------------------ */
 .page-hero {
   position: relative;

@@ -214,7 +214,7 @@ window.UH = window.UH || {};
     if (main) {
       const footer = document.createElement("footer");
       footer.className = "site-footer";
-      footer.innerHTML = `<p class="noselect">UniHelper · UMak is with you.</p>`;
+      footer.innerHTML = `<p class="noselect">UniHelper · UMak is with you.</p><p class="noselect proto-note">This website is only a prototype.</p>`;
       main.appendChild(footer);
     }
 
